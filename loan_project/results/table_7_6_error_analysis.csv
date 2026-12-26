@@ -1,0 +1,4 @@
+Group,Count,Mean duration,Mean credit_amount,Mean age,Top checking_status,Top purpose
+False positives (bad approved),35,20.7,3505.0,37.4,<0,radio/tv
+False negatives (good rejected),14,31.9,5813.0,34.3,0<=X<200,new car
+Correct predictions,151,20.3,3434.0,36.1,no checking,radio/tv

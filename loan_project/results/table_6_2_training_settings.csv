@@ -1,0 +1,10 @@
+Item,Details
+Loss function,"Log-loss (LR, GB); Gini impurity (RF splits)"
+Optimiser / learning rate,"LR: lbfgs; GB: stagewise gradient boosting, learning_rate=0.03"
+Batch size,Full batch (not applicable)
+Max epochs / max_iter,LR max_iter=1000; GB n_estimators=200
+Convergence tolerance,LR tol=1e-4 (default); GB runs all trees (no early stopping)
+Early stopping,None; best iteration read from validation curve (Table 6.4)
+Regularisation,"LR L2 (C=1); RF max_depth=8; GB max_depth=3, subsample=0.8"
+Cross-validation folds,5 (stratified)
+Total training time,1.20 s (final fits) + grid search

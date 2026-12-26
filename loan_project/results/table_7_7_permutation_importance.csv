@@ -1,0 +1,11 @@
+Feature,AUC drop when shuffled
+checking_status,0.11
+duration,0.072
+credit_amount,0.045
+savings_status,0.0251
+credit_history,0.0246
+age,0.0057
+other_payment_plans,0.0051
+installment_commitment,0.005
+property_magnitude,0.0041
+personal_status,0.0035

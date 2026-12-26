@@ -1,0 +1,22 @@
+S.No,Feature,Type,Range / categories,Role
+1,checking_status,categorical,"<0, 0<=X<200, no checking, >=200",Input
+2,duration,numeric,4 to 72,Input
+3,credit_history,categorical,"critical/other existing credit, existing paid, delayed previously, no credits/all paid, all paid",Input
+4,purpose,categorical,"radio/tv, education, furniture/equipment, new car, used car, business ...",Input
+5,credit_amount,numeric,250 to 18424,Input
+6,savings_status,categorical,"no known savings, <100, 500<=X<1000, >=1000, 100<=X<500",Input
+7,employment,categorical,">=7, 1<=X<4, 4<=X<7, unemployed, <1",Input
+8,installment_commitment,numeric,1 to 4,Input
+9,personal_status,categorical,"male single, female div/dep/mar, male div/sep, male mar/wid",Input
+10,other_parties,categorical,"none, guarantor, co applicant",Input
+11,residence_since,numeric,1 to 4,Input
+12,property_magnitude,categorical,"real estate, life insurance, no known property, car",Input
+13,age,numeric,19 to 75,Input
+14,other_payment_plans,categorical,"none, bank, stores",Input
+15,housing,categorical,"own, for free, rent",Input
+16,existing_credits,numeric,1 to 4,Input
+17,job,categorical,"skilled, unskilled resident, high qualif/self emp/mgmt, unemp/unskilled non res",Input
+18,num_dependents,numeric,1 to 2,Input
+19,own_telephone,categorical,"yes, none",Input
+20,foreign_worker,categorical,"yes, no",Input
+21,class,binary,good / bad,Target

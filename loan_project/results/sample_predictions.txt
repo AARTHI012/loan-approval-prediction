@@ -1,0 +1,3 @@
+Applicant 1: P(good)=0.75 -> APPROVE (actual: good)
+Applicant 2: P(good)=0.38 -> REJECT (actual: good)
+Applicant 3: P(good)=0.43 -> REJECT (actual: good)

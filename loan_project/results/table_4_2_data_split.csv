@@ -1,0 +1,4 @@
+Subset,Ratio (%),No. of samples,Class distribution (good %)
+Training,60,600,70.0
+Validation,20,200,70.0
+Test (held out),20,200,70.0

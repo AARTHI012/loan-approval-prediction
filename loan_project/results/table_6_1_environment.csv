@@ -1,0 +1,9 @@
+Item,Details
+Platform,Local PC / Colab (write which one you used)
+CPU,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD"
+CPU cores,16
+RAM / GPU,Fill manually (GPU not used)
+Operating system,Windows 11
+Python version,3.14.2
+Libraries,"numpy 2.4.2, pandas 2.3.3, scikit-learn 1.8.0, matplotlib 3.10.9, seaborn 0.13.2"
+Random seed,42

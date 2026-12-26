@@ -1,0 +1,6 @@
+Item,Details
+Converged at iteration,GB: all 200 trees; lowest validation loss at iteration 150
+Final train / validation loss,0.2972 / 0.4925
+Stopping reason,GB: max n_estimators reached; LR: tolerance reached after 31 iterations
+Effect of learning rate,Not varied here - optional: re-run with learning_rate 0.5 and compare the curve
+Convergence warnings,LR: 0 warning(s); numeric features were scaled to help convergence

@@ -1,0 +1,7 @@
+Step,Technique,Shape after
+Missing values,None needed (0 missing),1000 x 20
+Duplicates,None found,1000 x 20
+Outliers,Kept (tree models robust; see table_3_6),1000 x 20
+Encoding,One-hot (train fit only),600 x 61 (train)
+Scaling,StandardScaler on numeric (train fit only),600 x 61 (train)
+Class imbalance,"class_weight='balanced' (LR, RF)",unchanged

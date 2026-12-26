@@ -1,0 +1,10 @@
+Item,Details
+Number of instances,1000
+Number of input features,20
+Classes,"good=1 (700), bad=0 (300)"
+Data types,"7 numeric, 13 categorical"
+Missing values,0 total (0.00%)
+Duplicate records,0
+Class distribution,"good 70.0%, bad 30.0%"
+File format and size,"CSV, 136.7 KB"
+Time span,Not temporal (collected c. 1994)

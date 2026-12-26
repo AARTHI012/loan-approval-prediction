@@ -1,0 +1,8 @@
+Feature,IQR outliers,% of rows
+duration,70,7.0
+credit_amount,72,7.2
+installment_commitment,0,0.0
+residence_since,0,0.0
+age,23,2.3
+existing_credits,6,0.6
+num_dependents,155,15.5
